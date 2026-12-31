@@ -40,17 +40,19 @@ function stop() { playToken++; player.pause(); document.querySelectorAll('.playi
 const soundBtn = (file, label, cls = '') => file ? `<button type="button" class="snd ${cls}" data-play="${esc(file)}" aria-label="${esc(t('listen') + ': ' + label)}">${icon('sound')}</button>` : '';
 
 /* ---------- dictionary entry ---------- */
-const gloss = e => e.g.en.map(g => g[1]);
+const senses = e => e.g[lang] || e.g.en, gloss = e => senses(e).map(g => g[1]);
+const POS = {noun: 'nomino', verb: 'kitenzi', adj: 'kivumishi', adv: 'kielezi', num: 'namba', intj: 'kihisishi'}, posName = p => lang === 'sw' ? POS[p] || '' : p;
+const en = (html) => lang === 'en' ? html : '';   // translations appear only in the English interface
 function entrySheet(id, heard, pos) {
   const e = byId[id]; if (!e) return;
-  const g = [...e.g.en].sort((a, b) => (b[1].startsWith('of (') - a[1].startsWith('of (')) || (b[0] === pos) - (a[0] === pos));  // senses that fit the sentence first
+  const g = [...senses(e)].sort((a, b) => (b[1].startsWith('of (') - a[1].startsWith('of (')) || (b[0] === pos) - (a[0] === pos));  // senses that fit the sentence first
   const ex = (uses[id] || []).slice(0, 3);
   sheet.innerHTML = `<div class="entry">
     ${heard && fold(heard) !== fold(e.hw) ? `<p class="heard">${esc(heard)}</p>` : ''}
     <div class="hw"><h2 lang="sw">${esc(e.hw)}</h2>${soundBtn(e.audio, e.hw, 'big')}</div>
     ${e.pl ? `<p class="pl">${t('plural')}: <b lang="sw">${esc(e.pl)}</b></p>` : ''}
-    <ul class="gl" lang="en">${g.map(g => `<li>${esc(g[1])}${g[0] ? ` <i>${g[0]}</i>` : ''}</li>`).join('')}</ul>
-    ${ex.length ? `<h3>${t('inStories')}</h3>${ex.map(([s, i]) => `<div class="ex">${soundBtn(s.pages[i].audio, pageText(s.pages[i]))}<a href="#/story/${s.id}/${i}"><span lang="sw">${esc(pageText(s.pages[i]))}</span><small lang="en">${esc(s.pages[i].tr.en)}</small></a></div>`).join('')}` : ''}
+    <ul class="gl" lang="${lang}">${g.map(g => `<li>${esc(g[1])}${g[0] ? ` <i>${posName(g[0])}</i>` : ''}</li>`).join('')}</ul>
+    ${ex.length ? `<h3>${t('inStories')}</h3>${ex.map(([s, i]) => `<div class="ex">${soundBtn(s.pages[i].audio, pageText(s.pages[i]))}<a href="#/story/${s.id}/${i}"><span lang="sw">${esc(pageText(s.pages[i]))}</span>${en(`<small lang="en">${esc(s.pages[i].tr.en)}</small>`)}</a></div>`).join('')}` : ''}
     <button type="button" class="btn quiet" data-close>${t('close')}</button></div>`;
   if (!sheet.open) sheet.showModal(); sheet.scrollTop = 0;
 }
@@ -62,11 +64,11 @@ const V = {};
 V.stories = () => {
   const last = store.get('last'), lv = [...new Set(P.stories.map(s => s.level))];
   view.innerHTML = `<h1>${t('stories')}</h1>` + lv.map(l => `<h2 class="lv">${t('level')} ${l}</h2><div class="covers">${P.stories.filter(s => s.level === l).map(s =>
-    `<a class="cover" href="#/story/${s.id}/${last?.id === s.id ? last.p : 0}"><img src="${PACK + s.pages[0].img}" alt="" loading="lazy"><b lang="sw">${esc(s.title)}</b><small lang="en">${esc(s.tr.en)}</small></a>`).join('')}</div>`).join('');
+    `<a class="cover" href="#/story/${s.id}/${last?.id === s.id ? last.p : 0}"><img src="${PACK + s.pages[0].img}" alt="" loading="lazy"><b lang="sw">${esc(s.title)}</b>${en(`<small lang="en">${esc(s.tr.en)}</small>`)}</a>`).join('')}</div>`).join('');
 };
 V.story = (id, n = 0) => {
   const s = P.stories.find(s => s.id === id); if (!s) return go('stories');
-  let i = Math.min(Math.max(0, +n || 0), s.pages.length), tr = store.get('tr', false), auto = false;
+  let i = Math.min(Math.max(0, +n || 0), s.pages.length), tr = store.get('tr-' + lang, false), auto = false;
   const draw = () => {
     store.set('last', {id, p: i === s.pages.length ? 0 : i}); history.replaceState(null, '', `#/story/${id}/${i}`);
     if (i === s.pages.length) {
@@ -90,7 +92,7 @@ V.story = (id, n = 0) => {
   const click = e => {
     const b = e.target.closest('button'); if (!b) return;
     if (b.dataset.go) { auto = false; stop(); i = Math.max(0, i + +b.dataset.go); draw(); scrollTo(0, 0); }
-    else if ('tr' in b.dataset) { tr = !tr; store.set('tr', tr); auto = false; stop(); draw(); }
+    else if ('tr' in b.dataset) { tr = !tr; store.set('tr-' + lang, tr); auto = false; stop(); draw(); }
     else if ('all' in b.dataset) { auto = !auto; if (!auto) stop(); draw(); if (auto) run(); }
     else if (b.dataset.w) { auto = false; stop(); draw(); entrySheet(b.dataset.w, b.textContent, b.dataset.pos); }
     else if (b.dataset.play) { auto = false; }
@@ -107,11 +109,11 @@ V.dict = topic => {
     const s = fold(q.value.trim()); V.dict.q = q.value;
     let r = P.entries.filter(e => !topic || e.topics?.includes(topic));
     if (s) r = r.map(e => {
-      const h = fold(e.hw), g = gloss(e).map(fold); let k = 0;
+      const h = fold(e.hw), g = e.g.en.map(x => fold(x[1])), gs = (e.g.sw || []).map(x => fold(x[1])); let k = 0;
       if (h === s) k = 9; else if (e.pl && fold(e.pl) === s || e.forms?.has(s)) k = 8; else if (h.startsWith(s)) k = 6;
-      else if (g.some(x => x.replace(/^to |\(.*?\)/g, '').trim() === s)) k = 7; else if (g.some(x => (' ' + x.replace(/[^\p{L}\p{N}]+/gu, ' ')).includes(' ' + s))) k = 3; else if (h.includes(s)) k = 2;
+      else if (g.some(x => x.replace(/^to |\(.*?\)/g, '').trim() === s)) k = 7; else if (g.some(x => (' ' + x.replace(/[^\p{L}\p{N}]+/gu, ' ')).includes(' ' + s))) k = 3; else if (h.includes(s)) k = 2; else if (gs.some(x => (' ' + x.replace(/[^\p{L}\p{N}]+/gu, ' ')).includes(' ' + s))) k = 1;
       return [k, e]; }).filter(x => x[0]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
-    $('#list').innerHTML = r.slice(0, shown).map(e => `<li>${soundBtn(e.audio, e.hw) || '<span class="nosnd"></span>'}<button type="button" class="row" data-w="${esc(e.id)}"><b lang="sw">${esc(e.hw)}</b><span lang="en">${esc(gloss(e)[0])}</span></button></li>`).join('') || `<li class="empty">${t('none')}</li>`;
+    $('#list').innerHTML = r.slice(0, shown).map(e => `<li>${soundBtn(e.audio, e.hw) || '<span class="nosnd"></span>'}<button type="button" class="row" data-w="${esc(e.id)}"><b lang="sw">${esc(e.hw)}</b><span lang="${lang}">${esc(gloss(e)[0])}</span></button></li>`).join('') || `<li class="empty">${t('none')}</li>`;
     $('#more').hidden = r.length <= shown;
   };
   q.oninput = () => { shown = 60; draw(); }; $('#more').onclick = () => { shown += 60; draw(); };
@@ -126,7 +128,7 @@ V.learn = () => {
 V.sounds = () => { view.innerHTML = `<div class="bar"><a href="#/learn" class="ib" aria-label="${t('back')}">${icon('back')}</a></div><h1>${t('sounds')}</h1><p>${t('soundsHint')}</p><div class="abc" lang="sw">${P.sounds.map(([k, w]) => `<button type="button" ${byId[w].audio ? `data-play="${byId[w].audio}"` : 'disabled'}><b>${esc(k)}</b><span>${esc(byId[w].hw)}</span></button>`).join('')}</div>`; };
 V.lesson = id => {
   const l = P.lessons.find(l => l.id === id); if (!l) return go('learn');
-  view.innerHTML = `<div class="bar"><a href="#/learn" class="ib" aria-label="${t('back')}">${icon('back')}</a></div><h1>${esc(title(l))}</h1><ul class="words">${l.words.map(w => { const e = byId[w]; return `<li>${soundBtn(e.audio, e.hw) || '<span class="nosnd"></span>'}<button type="button" class="row" data-w="${esc(w)}"><b lang="sw">${esc(e.hw)}</b><span lang="en">${esc(gloss(e)[0])}</span></button></li>`; }).join('')}</ul>
+  view.innerHTML = `<div class="bar"><a href="#/learn" class="ib" aria-label="${t('back')}">${icon('back')}</a></div><h1>${esc(title(l))}</h1><ul class="words">${l.words.map(w => { const e = byId[w]; return `<li>${soundBtn(e.audio, e.hw) || '<span class="nosnd"></span>'}<button type="button" class="row" data-w="${esc(w)}"><b lang="sw">${esc(e.hw)}</b><span lang="${lang}">${esc(gloss(e)[0])}</span></button></li>`; }).join('')}</ul>
     <div class="acts"><a class="btn" href="#/practice/${id}">${t('practice')}</a><a class="btn quiet" href="#/story/${l.story}/0">${t('readStory')}</a></div>`;
   view.onclick = e => { const b = e.target.closest('[data-w]'); if (b) entrySheet(b.dataset.w); };
 };
