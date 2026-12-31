@@ -25,7 +25,8 @@ Write a script that produces the same `pack.json`, then change `packs/swa` in `a
 - `lessons`: a word list and a linked story
 - `sounds`: letter and example word
 
-The app currently shows glosses from `en`; showing Swahili glosses needs a small change in `app.js`.
+Glosses follow the interface language (`sw` or `en`), falling back to English when a Swahili one is missing.
+The Swahili definitions in `tools/glosses_sw.txt` are drafts and need checking by a fluent speaker.
 
 ## Sources
 

@@ -34,7 +34,13 @@ let n = 0; const ok = (c, m) => { assert(c, 'FAILED: ' + m); console.log('ok', +
       else { while (await pg.locator('.pool button:enabled').count()) await pg.locator('.pool button:enabled').first().click(); if (l.id === 'wanyama') await shot('8-build'); await pg.click('#chk'); }
       await pg.click('#fb .btn'); } }
   ok(true, 'all lessons can be completed'); await wide('practice');
-  await pg.click('#lang'); ok((await pg.textContent('#tabs a')).trim() === 'Stories', 'interface switches to English'); await pg.click('#lang');
+  ok(pack.entries.every(e => e.g.sw?.length), 'every entry has a Swahili definition');
+  const english = () => pg.evaluate(() => [...document.querySelectorAll('main [lang=en], dialog [lang=en]')].map(e => e.textContent.trim()).filter(Boolean));
+  for (const h of ['stories', 'story/0141/1', 'dict', 'learn', 'sounds', 'lesson/wanyama', 'offline']) { await go(h); const x = await english(); assert(!x.length, h + ' shows English: ' + x.slice(0, 3)); }
+  await go('story/0141/1'); await pg.locator('.w', {hasText: 'marafiki'}).click(); assert(!(await english()).length); await shot('3-entry'); await pg.click('[data-close]');
+  ok(true, 'no English content in the Swahili interface');
+  await go('dict'); await shot('4-dict');
+  await pg.click('#lang'); ok((await pg.textContent('#list .row span')) === pack.entries[0].g.en[0][1], 'English interface shows English definitions'); ok((await pg.textContent('#tabs a')).trim() === 'Stories', 'interface switches to English'); await pg.click('#lang');
   await go('offline'); await pg.click('[data-sv="0141"]'); await pg.waitForSelector('[data-rm="0141"]', {timeout: 20000}); await shot('9-offline'); await wide('offline');
   await pg.click('#off [data-all]'); await pg.waitForFunction(() => !document.querySelector('[data-sv],#off progress,#off [data-all]'), null, {timeout: 60000}); ok(true, 'save everything finishes');
   extra = '\n/* updated */';

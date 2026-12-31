@@ -1,0 +1,514 @@
+# Swahili definitions: entry|sense; sense   Optional word type before a sense: n: v: a: d: i: (nomino kitenzi kivumishi kielezi kihisishi)
+# DRAFT, not yet checked by a fluent speaker.
+abadi|milele; daima
+abu|baba
+acha|toka mahali au kwa mtu na kumwacha nyuma; koma kufanya jambo; ruhusu
+adhuhuri|wakati wa saa sita mchana
+adui|mtu anayekuchukia au kupigana nawe
+aina|namna; jinsi
+ajabu|n:jambo la kushangaza; a:-a kushangaza
+ake|-a yeye
+akina|kundi la watu wa aina moja au familia moja
+ako|-a wewe
+akraba|ndugu; jamaa wa familia
+alikwa|itwa kwenye shughuli au sherehe
+amani|hali ya utulivu bila vita wala ugomvi
+amfibia|mnyama anayeishi majini na nchi kavu, kama chura
+ami|kaka au mdogo wa kiume wa baba
+amua|kata shauri; maliza ugomvi kwa kutoa hukumu
+andika|weka maneno kwenye karatasi au mahali pengine; chora
+angalia|tazama; kuwa mwangalifu
+angu|-a mimi
+anza|fanya jambo kwa mara ya kwanza; shika mwanzo wa jambo
+ao|-a wao
+aorta|mshipa mkubwa unaotoa damu kwenye moyo
+ardhi|nchi kavu; udongo
+asa|v:kataza; v:onya; n:fimbo ya kutembelea
+asali|kitu kitamu kinachotengenezwa na nyuki
+asante|i:neno la kushukuru; n:shukrani
+asubuhi|wakati jua linapochomoza hadi kabla ya mchana
+baada|wakati unaofuata jambo fulani
+baba|mzazi wa kiume
+babu|baba wa baba au wa mama; mtu wa ukoo wa zamani
+badilika|kuwa tofauti na mwanzo
+baini|tambua; elewa wazi
+baiskeli|chombo cha magurudumu mawili kinachoendeshwa kwa miguu
+bano|alama ya kuzungushia maneno, kama ( ); kifaa cha kubania mbao
+barabara|n:njia pana ya magari na watu; a:sawasawa; d:kwa usahihi kabisa
+baya|isiyo zuri; -ovu
+beba|chukua mzigo mkononi, kichwani au mgongoni
+bega|sehemu ya mwili kati ya shingo na mkono
+bibi|mama wa baba au wa mama; neno la heshima kwa mwanamke
+bibo|tunda la mkorosho
+bidii|juhudi; kufanya kazi kwa nguvu na moyo
+bila|pasipo; pasipo kuwa na
+binamu|mtoto wa mjomba, shangazi au ndugu wa wazazi
+binti|mtoto wa kike; msichana
+boga|tunda kubwa la mboga, la rangi ya njano au kijani
+bonde|sehemu ya chini kati ya milima au vilima
+bongo|ubongo; akili
+bora|-zuri zaidi; -a hali ya juu
+bustani|mahali panapopandwa maua, mboga au miti
+cha|neno la kuunganisha; v:pambazuka; v:ogopa
+chafya|hewa inayotoka kwa nguvu puani na mdomoni
+chai|kinywaji cha moto cha majani ya mchai; chakula cha asubuhi
+chakula|kitu cha kula
+chawa|mdudu mdogo anayenyonya damu na kuishi kwenye nywele au nguo
+cheche|chembe ndogo ya moto inayoruka; kipande
+cheka|onyesha furaha kwa sauti na uso
+chenji|n:pesa zinazorudishwa baada ya kulipa zaidi; v:badilisha pesa
+cheza|fanya mchezo; tikisa mwili kwa kufuata mdundo
+chini|sehemu isiyo juu; kwenye ardhi
+chochote|kitu chote kile, bila kuchagua
+choma|unguza kwa moto; pika juu ya makaa; toboa kwa kitu chenye ncha
+chukua|twaa; beba na kwenda nacho
+chumvi|kitu cheupe cha kutia ladha kwenye chakula
+chuo|mahali pa kusoma, hasa masomo ya juu au ya dini
+chura|mnyama mdogo anayerukaruka na kuishi majini na nchi kavu
+dada|ndugu wa kike, hasa mkubwa
+dakika|muda wa sekunde sitini
+daku|chakula cha usiku kabla ya alfajiri wakati wa kufunga
+dali|mwisho wa jambo
+debe|chombo cha bati cha kuwekea maji, mafuta au nafaka
+dele|chombo cha kutengenezea na kumiminia kahawa
+demani|upepo unaovuma kutoka baharini; majira ya upepo huo
+dereva|mtu anayeendesha gari
+dhahabu|n:madini ya thamani ya rangi ya njano; a:-a rangi ya madini hayo
+dharau|n:hali ya kutomheshimu mtu; v:tomheshimu mtu
+dila|chombo cha kutekea maji
+dira|kifaa cha kuonyesha kaskazini na kusini
+dirisha|nafasi ukutani ya kupitisha mwanga na hewa
+dogo|isiyo kubwa
+dumu|v:endelea kuwepo kwa muda mrefu; n:chombo cha kuwekea maji au mafuta
+dura|aina ya kasuku
+ekundu|-a rangi ya damu
+elekea|enda upande wa; kuwa karibu kufanya
+embamba|isiyo pana; isiyo nene
+embe|tunda tamu la mwembe
+enda|toka mahali na kufika pengine; songa mbele
+enea|sambaa kila mahali; tosha
+enye|-liyo na; -a kuwa na
+etu|-a sisi
+eupe|-a rangi ya maziwa; -a mwanga
+eusi|-a rangi ya makaa; -a giza
+fahamu|n:uwezo wa kuelewa; v:jua; v:elewa
+familia|baba, mama, watoto na ndugu zao
+fanya|tenda; jifanya
+fariki|kufa
+feri|chombo cha kuvusha watu na magari majini
+ficha|weka mahali pasipoonekana
+figo|kiungo cha mwili kinachosafisha damu
+fika|wasili; ingia mahali ulipokuwa ukienda
+fisi|mnyama wa porini anayekula mizoga; mtu mlafi
+fremu|umbo la mbao au chuma linaloshikilia mlango, picha au kitu kingine
+fuata|enda nyuma ya; iga; tii
+fundisha|mpa mtu elimu au ujuzi
+funga|ziba; kaza kwa kamba; weka gerezani; tia mpira golini
+fungua|ondoa kilichofunga; jifungua mtoto
+fungwa|zibwa au kazwa; wekwa gerezani; shindwa katika mchezo
+fupi|isiyo refu
+furahi|kuwa na furaha
+gamba|ngozi ngumu ya nyoka au samaki; ganda la mti
+ganda|n:sehemu ya nje inayofunika tunda, yai au mti; v:kuwa kigumu kwa baridi
+gani|neno la kuuliza aina au jinsi
+gari|chombo cha magurudumu cha kubeba watu au mizigo
+ghali|-a bei kubwa
+ghamu|huzuni; majonzi
+giza|hali ya kukosa mwanga
+goli|bao katika mchezo; milango ambapo mpira huingizwa
+gumba|n:kidole kinene cha mkono; a:-siozaa
+habari|taarifa ya jambo lililotokea
+hadi|mpaka
+hadithi|n:masimulizi ya jambo la kweli au la kubuni; v:simulia
+hai|-enye uhai; -siokufa
+halafu|kisha; baadaye
+hamasa|moyo wa kutaka kufanya jambo
+hamu|shauku ya kutaka kitu
+harufu|kile kinachosikika kwa pua
+harusi|sherehe ya ndoa
+hasira|hali ya kukasirika
+hesabu|n:somo au kazi ya namba; n:idadi; v:tafuta idadi
+hii|-a karibu na msemaji
+hitaji|taka kitu kwa sababu ni lazima
+hiyo|-liyotajwa; -a karibu na msikilizaji
+hoji|uliza maswali
+hujambo|salamu ya kumuuliza mtu hali yake
+huko|mahali pale pa mbali
+huku|wakati jambo jingine likiendelea; mahali hapa
+huzuni|hali ya kutokuwa na furaha
+ila|isipokuwa; lakini
+ili|kwa kusudi la
+imba|toa sauti ya wimbo
+ingi|-a idadi kubwa; isiyo chache
+ingine|tofauti na hii; -a ziada
+ini|kiungo kikubwa cha mwili kilicho tumboni; moyo wa hisia
+ishi|kuwa hai; kaa mahali
+ita|mwambia mtu aje; pa jina
+itika|jibu unapoitwa
+itwa|kuwa na jina la; ambiwa uje
+iva|kuwa tayari kuliwa, kama tunda au chakula
+ja|fika hapa; sogea upande wa msemaji
+jamii|n:watu wanaoishi pamoja; n:jumla ya vitu
+jana|d:siku iliyotangulia leo; n:mtoto wa nyuki
+jembe|kifaa cha kulimia
+jibu|n:maneno ya kumrudishia aliyeuliza; v:toa maneno kwa aliyeuliza
+jicho|kiungo cha kuonea
+jino|kiungo kigumu mdomoni cha kutafunia
+jinsi|n:namna; n:aina; d:kwa namna ambayo
+jioni|wakati jua linapokaribia kuzama
+jira|kiungo cha chakula, mbegu zenye harufu nzuri; mstari wa kwenye grafu
+jongoo|mdudu mrefu mwenye miguu mingi
+joto|hali ya kuwa na moto; kutokuwa na baridi
+jua|n:nyota inayotoa mwanga na joto mchana; v:fahamu; v:kuwa na ujuzi
+juma|wiki; siku saba
+juto|majuto; huzuni kwa kosa lililofanywa
+juu|d:sehemu isiyo chini; d:kuhusu; n:sehemu ya mwisho kwenda angani
+kaka|ndugu wa kiume, hasa mkubwa
+kale|n:nyakati za zamani sana; a:-a zamani
+kama|mfano wa; ikiwa; v:toa maziwa kwa ng'ombe au mbuzi
+kamatwa|shikwa na polisi au mtu
+kamilisha|maliza kabisa
+kani|nguvu; sherehe
+karibia|v:sogea karibu; d:nusura
+karibu|i:neno la kumpokea mgeni; i:jibu la asante; d:sio mbali
+karne|muda wa miaka mia moja
+karoti|mboga ya mzizi ya rangi ya machungwa
+kasha|sanduku la kuwekea vitu
+kasi|n:mwendo wa haraka; d:upesi
+kasirika|pata hasira
+kata|v:gawa kwa kisu au kitu chenye makali; v:nunua tiketi; n:eneo la utawala
+katika|ndani ya; kwenye
+kazi|shughuli; ajira ya kupata pesa
+kelele|sauti kubwa zinazosumbua
+keti|kaa kwenye kiti au chini
+kiafrika|-a Afrika
+kiasi|n:kipimo; n:bei; d:kidogo
+kichwa|sehemu ya juu ya mwili yenye uso na ubongo; jina la habari au kitabu
+kidogo|sio sana; kwa kiasi cha chini
+kidole|sehemu ya mwisho ya mkono au mguu; kuna tano kila upande
+kijani|a:-a rangi ya majani; n:jani dogo
+kijiji|mahali wanapoishi watu, padogo kuliko mji
+kijiti|kipande kidogo cha mti
+kijivu|-a rangi ya majivu
+kikombe|chombo cha kunywea chai au maji
+kila|-ote mmoja mmoja
+kimbia|enda mbio; toroka
+kimbiza|fuata mbio ili kukamata
+kinda|mtoto wa ndege
+kipepeo|mdudu mwenye mabawa ya rangi nzuri; kifaa cha kujipepea
+kisha|halafu; baada ya hapo
+kisu|kifaa chenye makali cha kukatia
+kitabu|kurasa zilizounganishwa zenye maandishi ya kusoma
+kitanda|kifaa cha kulalia
+kiti|kifaa cha kukalia
+kitu|chochote kisicho mtu wala mnyama
+kiumbe|chochote chenye uhai
+kivuli|sehemu yenye giza mahali jua limezuiwa
+kiwi|tunda dogo lenye nyama ya kijani
+kofi|kiganja; pigo la kiganja; sauti ya kupiga viganja kwa furaha
+kohoa|toa hewa kifuani kwa nguvu na sauti
+kua|ongezeka ukubwa au umri
+kubwa|-enye ukubwa mwingi
+kuku|ndege anayefugwa kwa mayai na nyama
+kumbuka|rudisha jambo akilini; tosahau
+kumi|namba 10; tisa na moja
+kuni|vipande vya miti vya kuwashia moto
+kutana|onana na mtu mahali
+kutoka|kuanzia mahali au wakati fulani
+kuwa|kuwepo; kufikia hali fulani; neno la kuunganisha sentensi: kwamba
+kwa|kwa kutumia; kwa ajili ya; mahali pa mtu
+kwaheri|salamu ya kuagana
+kwamba|neno la kuunganisha sentensi: kuwa
+kwanza|-a mwanzo; kabla ya mengine yote
+kwea|panda juu
+kwenye|katika; mahali penye
+la|neno la kuunganisha; v:tia chakula mdomoni na kumeza; i:hapana
+ladha|jinsi kitu kinavyosikika mdomoni
+lakini|ila; neno la kuonyesha tofauti
+lala|pata usingizi; jinyoosha kitandani
+lalamika|sema kwamba hujaridhika
+le|-a mbali na msemaji na msikilizaji
+leo|siku hii ya sasa
+leta|fikisha kitu hapa
+lia|toa machozi; toa sauti
+lima|chimba na kutayarisha shamba
+lini|neno la kuuliza wakati
+lipa|toa pesa kwa kitu au kazi
+mafuriko|maji mengi yanayofunika nchi kavu
+maisha|muda wa kuwa hai; hali ya kuishi
+maji|kinywaji kisicho na rangi, cha mvua, mito na bahari
+majira|kipindi cha mwaka; wakati
+makini|n:hali ya kuzingatia; a:-enye kuzingatia; a:-tulivu
+mama|mzazi wa kike; neno la heshima kwa mwanamke mkubwa
+mamba|mnyama mkubwa wa mtoni mwenye meno makali; aina ya nyoka mwenye sumu
+mara|n:idadi ya kutokea kwa jambo; d:ghafla
+marahaba|jibu la shikamoo
+maridadi|a:-a kupendeza; n:hali ya kupendeza
+mashariki|upande jua linapochomoza
+maskini|bila mali wala pesa
+mate|maji ya mdomoni
+maya|hasira
+mbali|sio karibu; tofauti
+mbegu|punje ya kupandwa ili mmea uote
+mbili|namba 2; moja na moja
+mbuzi|mnyama wa kufugwa mwenye pembe na ndevu; kifaa cha kukunia nazi
+mbwa|mnyama wa kufugwa anayelinda nyumba na kubweka
+mche|mmea mdogo wa kupandikizwa
+mchezaji|mtu anayecheza mchezo
+mchezo|jambo la kujifurahisha au kushindana
+mchwa|mdudu anayekula miti na kujenga kichuguu
+mdimu|mti unaozaa ndimu
+mdogo|sio mkubwa; ndugu aliyezaliwa baada yako
+mdomo|sehemu ya uso ya kulia na kusemea; sehemu ya ndege ya kulia
+mdudu|kiumbe mdogo mwenye miguu sita au zaidi, kama nzi
+mea|ota; chipua
+mesi|chumba cha kulia chakula cha watu wengi
+meza|n:kifaa cha kuwekea chakula au vitu; v:pitisha kitu kooni hadi tumboni
+mgonjwa|mtu asiye na afya nzuri
+mguu|kiungo cha kutembelea
+milioni|elfu mara elfu
+mjomba|kaka au mdogo wa kiume wa mama
+mkate|chakula cha unga wa ngano kilichookwa
+mke|mwanamke aliyeolewa na mtu
+mkono|kiungo cha kushikia
+mkunga|mwanamke anayesaidia mama kujifungua; aina ya samaki mrefu
+mlango|mahali pa kuingilia; sura ya kitabu; tawi la ukoo
+mlia|mstari wa rangi tofauti, kama wa punda milia
+mlima|sehemu ya ardhi iliyoinuka sana
+mlio|sauti ya mnyama au kitu
+mmea|kitu kinachoota ardhini, kama mti au nyasi
+mno|sana; kupita kiasi
+mnyama|kiumbe hai kama ng'ombe, simba au mbuzi
+moja|n:namba 1; a:-sio tofauti
+moto|kitu kinachounguza na kutoa mwanga; joto kali; bidii
+mpaka|hadi; n:mahali nchi au shamba linapoishia
+mpini|sehemu ya kushikia jembe, kisu au shoka
+mpira|kitu cha mviringo cha kuchezea; mchezo wa timu mbili; kitu kinachovutika; mmea wenye utomvu
+mpwa|mtoto wa ndugu yako
+mshindani|mtu anayeshindana na mwingine
+msichana|mtoto wa kike anayekua
+msitu|mahali penye miti mingi
+mteremko|sehemu ya ardhi inayoshuka
+mti|mmea mkubwa wenye shina na matawi; ubao
+mto|maji mengi yanayotiririka kwenda ziwani au baharini; kitu cha kulazia kichwa
+mtoto|mtu mdogo ambaye hajakua; mwana wa mtu
+mtu|binadamu
+muda|kipindi cha wakati
+mvua|maji yanayoanguka kutoka mawinguni
+mwa|neno la kuunganisha
+mwaka|muda wa miezi kumi na miwili
+mwana|mtoto wa mtu fulani
+mwanamke|mtu mzima wa kike
+mwanamume|mtu mzima wa kiume
+mwanga|kitu kinachowezesha kuona; nuru
+mwenye|aliye na kitu
+mwenyewe|mtu mwenye kitu; bila msaada wa mwingine
+mwerevu|mtu mwenye akili; mjanja
+mwezi|kitu kinachong'aa angani usiku; muda wa siku thelathini hivi
+mwisho|n:mahali au wakati jambo linapoishia; a:-a kumalizia
+mwongo|mtu anayesema uongo; kipindi cha miaka kumi
+mzazi|baba au mama
+mzoga|mwili wa mnyama aliyekufa
+na|pamoja; neno la kuunganisha maneno
+nafasi|mahali patupu; wakati wa kufanya jambo; bahati
+nanasi|tunda tamu lenye ganda la miiba
+nane|namba 8; saba na moja
+nani|neno la kuuliza jina la mtu
+nao|na wao; pamoja na wao
+nauli|pesa ya kulipia safari
+naye|na yeye; pamoja na yeye
+nazi|tunda la mnazi
+nchi|eneo lenye serikali yake; ardhi
+ndama|mtoto wa ng'ombe
+ndani|sio nje; sehemu iliyofunikwa
+ndege|mnyama mwenye mabawa na manyoya; chombo cha kusafiri angani
+ndio|ndiyo; neno la kukubali
+ndivyo|kwa namna hiyo
+ndiyo|neno la kukubali
+ndizi|tunda refu la mgomba
+ndoa|maisha ya mume na mke waliooana
+ndugu|mtu wa familia moja; rafiki wa karibu
+ng'ombe|mnyama mkubwa wa kufugwa kwa maziwa na nyama
+ngiri|nguruwe wa porini mwenye pembe za mdomoni
+nguruma|toa sauti nzito kama ya simba au radi
+nguvu|uwezo wa kufanya kazi nzito; mamlaka
+ni|neno la kueleza jinsi kitu kilivyo
+nina|mama mzazi
+nini|neno la kuuliza kitu
+njaa|hali ya kutaka chakula; ukosefu wa chakula
+njano|-a rangi ya ndizi mbivu
+nje|sio ndani
+njia|mahali pa kupita; namna ya kufanya
+nne|namba 4; tatu na moja
+nunua|pata kitu kwa kulipa pesa
+nyama|sehemu laini ya mwili wa mnyama inayoliwa
+nyasi|majani membamba yanayoliwa na mifugo
+nyati|mnyama mkubwa wa porini kama ng'ombe, mwenye pembe nene
+nyoka|mnyama mrefu asiye na miguu
+nyumba|jengo la kuishi
+nywa|meza maji au kinywaji kingine
+nzuri|-a kupendeza; isiyo mbaya
+ogelea|enda majini kwa kutumia mikono na miguu
+ogopa|kuwa na hofu
+omba|taka kupewa kitu; sali
+ona|tambua kwa macho; hisi; dhani
+ondo|goti
+ondoka|toka mahali; simama na kwenda
+ote|bila kubaki; -zima
+pa|v:kabidhi mtu kitu; neno la kuunganisha
+pacha|mmoja wa watoto wawili waliozaliwa pamoja
+paja|sehemu ya mguu juu ya goti
+paka|n:mnyama mdogo wa kufugwa anayekamata panya; v:tia rangi au mafuta juu ya kitu
+pamoja|bila kutengana; kwa ushirikiano
+panda|v:enda juu; v:tia mbegu ardhini; v:ingia kwenye chombo cha safari
+papa|n:samaki mkubwa mwenye meno makali; v:tetemeka
+pata|v:fikia kuwa na kitu; n:bawaba ya mlango
+pekee|-a peke yake
+penalti|adhabu ya kupiga mpira golini
+penda|kuwa na mapenzi kwa; vutiwa na
+pera|tunda la mpera, lenye mbegu ndogo nyingi
+pesa|kitu cha kununulia; fedha
+piga|gonga kwa mkono au kitu; toa sauti kwa ala ya muziki
+pigiana|tendeana au rushiana jambo moja, kama simu au mpira
+pika|tayarisha chakula kwa moto
+pipa|chombo kikubwa cha mviringo cha kuwekea maji au mafuta
+pita|enda mbele ya mahali au mtu; zidi
+pitisha|ruhusu kupita; kubali jambo rasmi
+podo|mfuko wa kuwekea mishale
+pokea|chukua kitu unachopewa; karibisha
+posa|v:omba kuoa; n:ombi la kuoa
+pua|kiungo cha kunusia na kupumulia; chuma kigumu
+punda|mnyama wa kubeba mizigo mwenye masikio marefu
+punga|tikisa mkono au kitu hewani; pungua; toa pepo
+pure|chakula cha mahindi na maharagwe yaliyochemshwa pamoja
+pya|-siotumika; -a karibuni
+rafiki|mtu unayempenda na kumwamini
+rasi|sehemu ya nchi kavu iliyoingia baharini; kichwa; kiongozi
+refu|isiyo fupi; -enye kina
+rudi|enda tena mahali ulipotoka
+rudisha|peleka kitu kilikotoka
+rutuba|hali ya udongo kuwezesha mimea kukua vizuri; unyevu
+saba|namba 7; sita na moja
+sababu|jambo linalofanya kitu kitokee
+sabuni|kitu cha kuogea na kufulia
+safari|mwendo wa kwenda mahali pa mbali; mara
+safiri|enda mahali pa mbali
+sahani|chombo cha kulia chakula
+saidia|fanya kazi ya mtu iwe rahisi; auni
+samaki|mnyama wa majini mwenye mapezi
+sana|d:kwa kiasi kikubwa; v:tengeneza vitu vya chuma
+sauti|kinachosikika kwa masikio
+sekunde|sehemu ndogo ya wakati; sitini ni dakika moja
+sema|toa maneno; ongea
+shamba|ardhi ya kulima; nje ya mji
+shambulia|vamia kwa nguvu
+shangazi|dada wa baba
+shawishi|fanya mtu akubali jambo
+shikamoo|salamu ya heshima kwa mtu mkubwa
+shindana|jaribu kumshinda mwingine
+shindwa|toweza; kosa ushindi
+shtuka|pata mshangao wa ghafla
+shule|mahali pa kusomea watoto
+sijambo|jibu la hujambo; niko salama
+sikia|pata sauti kwa masikio; tii; hisi
+sikiliza|tega sikio; zingatia sauti
+sikio|kiungo cha kusikia
+sikitiko|huzuni; majuto
+siku|muda wa saa ishirini na nne
+simba|mnyama mkali wa porini anayeitwa mfalme wa wanyama
+sita|n:namba 6; n:tano na moja; v:kuwa na shaka kabla ya kufanya
+soda|kinywaji baridi chenye gesi na sukari
+sofa|kiti kikubwa laini cha watu zaidi ya mmoja
+soko|mahali pa kuuzia na kununulia vitu
+soma|tambua maneno yaliyoandikwa; pata elimu
+somea|tamkia mtu maandishi; pata elimu ya jambo fulani
+somo|kitu cha kujifunza; mtu wa jina moja nawe
+soni|aibu; haya
+sukari|kitu kitamu cha kutia kwenye chai
+sura|uso; jinsi mtu au kitu kinavyoonekana; sehemu ya kitabu
+sushi|chakula cha Kijapani cha wali na samaki
+swala|mnyama wa porini mwenye mbio, kama mbuzi mwembamba; ibada ya Waislamu
+taa|kifaa cha kutoa mwanga
+tafadhali|neno la kuomba kwa adabu
+tafuta|jaribu kupata kitu kisichoonekana
+taka|v:kuwa na haja ya; n:uchafu
+tamaa|hamu kubwa ya kupata kitu; matumaini
+tamu|-enye ladha nzuri kama sukari
+tangi|chombo kikubwa cha kuhifadhia maji au mafuta
+tango|tunda refu la kijani la kachumbari; aina ya dansi
+tangu|kuanzia wakati fulani
+tano|namba 5; nne na moja
+taratibu|d:polepole; d:kwa uangalifu; n:namna ya kufanya mambo kwa mpangilio
+taslimu|pesa inayotolewa mkononi papo hapo
+tatu|namba 3; mbili na moja
+teksi|gari la kukodi la kubeba abiria
+tema|toa kitu mdomoni kwa nguvu; kata kwa panga
+tembea|enda kwa miguu
+tembo|mnyama mkubwa sana mwenye mkonga; pombe ya mnazi
+tena|kwa mara nyingine; zaidi ya hayo
+tengeneza|unda kitu; rekebisha kilichoharibika
+thelathini|namba 30; kumi mara tatu
+theluji|barafu laini nyeupe inayoanguka kutoka angani
+tisa|namba 9; nane na moja
+tiwa|wekwa ndani; pewa hali fulani
+toa|ondoa kitu ndani; pa mtu kitu
+tokana|kuwa na chanzo katika
+tokea|onekana; anzia mahali
+tomato|nyanya
+toroka|kimbia kwa siri; kwepa kukamatwa
+tumbo|sehemu ya mwili ambamo chakula huenda
+tumia|fanya kazi kwa kitu; maliza pesa
+tumika|fanyiwa kazi; faa kwa kazi
+tunda|sehemu ya mmea yenye mbegu, mara nyingi tamu
+tupa|v:rusha; v:acha kitu kisichotakiwa; n:kifaa cha kunolea
+tupu|bila kitu ndani; bila nguo
+tuzo|zawadi ya kushinda au kufanya vizuri
+twiga|mnyama mwenye shingo ndefu sana
+udongo|sehemu laini ya ardhi inayootesha mimea
+uhuru|hali ya kutotawaliwa na mwingine
+ujumbe|habari inayopelekwa kwa mtu; kundi la wawakilishi
+uketo|kina kirefu sana; bisi
+ukimya|hali ya kutokuwa na sauti
+ulimi|kiungo cha mdomoni cha kuonjea na kusemea
+ulimwengu|dunia na vyote vilivyomo
+uliza|taka jibu kutoka kwa mtu
+uma|n:kifaa cha kulia chenye meno; v:shika kwa meno; v:leta maumivu
+umakini|hali ya kuzingatia jambo
+umri|miaka ya kuishi
+unyasi|jani moja jembamba la malisho
+upande|sehemu ya kushoto, kulia, mbele au nyuma; kipande
+upepo|hewa inayovuma
+usiku|wakati wa giza baada ya jua kuzama
+uso|sehemu ya mbele ya kichwa yenye macho, pua na mdomo
+uti|mfupa wa mgongo; shina la mti
+utoto|kipindi cha kuwa mtoto
+uwanja|eneo wazi la michezo au mikutano; taaluma
+uwezo|nguvu au ujuzi wa kufanya jambo
+uza|toa kitu ili ulipwe pesa
+vaa|weka nguo mwilini
+vena|mshipa unaorudisha damu kwenye moyo
+vuka|toka upande mmoja hadi wa pili
+vyema|d:vizuri; i:sawa
+wa|neno la kuunganisha; v:kuwepo; v:fikia hali fulani
+wa na|miliki; -enye
+wadia|fika kwa wakati wake
+wakati|muda; saa au kipindi cha jambo
+washa|tia moto; fanya taa au mashine ifanye kazi
+wasiwasi|hofu; kukosa utulivu wa moyo
+weka|tia kitu mahali; hifadhi
+wewe|mtu ninayezungumza naye
+weza|kuwa na nguvu au ujuzi wa kufanya
+wili|moja na moja
+wimbo|maneno yanayoimbwa
+ya|neno la kuunganisha
+yai|kitu cha mviringo kinachotagwa na kuku au ndege
+za|neno la kuunganisha
+zaidi|d:kupita kiasi cha kingine; n:nyongeza
+zama|n:kipindi cha kale; v:enda chini ya maji; v:potea chini, kama jua jioni
+zamani|n:wakati uliopita kitambo; d:hapo kale
+zamu|nafasi ya mtu kufanya jambo kwa mpangilio
+zawadi|kitu unachopewa bure kwa upendo
+zidi|kuwa zaidi ya; ongezeka
+zima|a:-ote; a:-liokomaa; v:fanya moto au taa isiwake
+ziwa|eneo kubwa la maji lililozungukwa na nchi kavu; kiungo cha mama cha kunyonyesha
+zuri|-a kupendeza; -ema

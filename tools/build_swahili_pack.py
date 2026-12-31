@@ -55,6 +55,13 @@ for l in open(CACHE+'/sw.jsonl'):
     E[norm(w).strip('-')].append(d)
 GLOSS={'mdogo':['small, little (form of -dogo)','younger brother or sister'],'kuwa':['to be','that (joins two clauses)'],'kwaheri':['goodbye'],'nzuri':['good, nice (form of -zuri)'],'chochote':['any, anything'],'naye':['and he/she; with him/her'],'nao':['and them; with them']}   # hand-written where Wiktionary only cross-refers
 AGREE={}
+SW={}
+for l in open(HERE+'/glosses_sw.txt'):
+    if l.strip() and l[0]!='#':
+        k,v=l.strip().split('|'); SW[k]=[x.strip() for x in v.split(';')]
+TAG={'n':'noun','v':'verb','a':'adj','d':'adv','i':'intj'}
+def sw_senses(w,default):
+    return [[TAG[m[1]],m[2]] if (m:=re.match(r'([nvadi]):(.+)',x)) else ['' if any(re.match('[nvadi]:',y) for y in SW[w]) else default,x] for x in SW[w]]
 def senses(d):
     if d['word'] in GLOSS: return GLOSS[d['word']]
     o=[]
@@ -70,6 +77,7 @@ def senses(d):
         if re.search(r'\b(form|plural) of ',g) and ': ' in g and 'obsolete' not in s.get('tags',[]): o.append(g.split(': ',1)[1]); continue
         if {'form-of','alt-of','obsolete','vulgar','derogatory','offensive','slang'}&set(s.get('tags',[])): continue
         g=(s.get('glosses') or [''])[-1]
+        if re.search(r'\bsex|copulat|menstruat|private parts|philander|bathroom',g): continue
         if g and not re.match(r'(inflection|plural|[\w\s-]*\bform) of',g): o.append(g)
     return o
 LEM={w:ds for w,ds in ((w,[d for d in ds if senses(d)]) for w,ds in E.items()) if ds}
@@ -154,6 +162,8 @@ for n,(w,_) in enumerate(sorted(used.items())):
         for x in senses(d)[:4]:
             if x not in [y[1] for y in g]: g.append(['' if w in GLOSS else POS.get(d['pos'],''),x])
     e=dict(id=w,hw=ds[0]['word'],g={'en':g[:6]})
+    if w in SW: e['g']['sw']=sw_senses(w,g[0][0])
+    else: print('NO SWAHILI DEFINITION:',w)
     pl=next((f['form'] for d in ds for f in d.get('forms',[]) if 'plural' in f.get('tags',[]) and 'class' in ' '.join(f['tags'])),None)
     if pl and pl!=w: e['pl']=pl
     if t:=topics(ds): e['topics']=t
@@ -164,7 +174,7 @@ for n,(w,_) in enumerate(sorted(used.items())):
             shutil.copy(c,f'{OUT}/words/{fn}'); e['audio']='words/'+fn; ab+=os.path.getsize(c); credits[tuple(info.get(name) or ['?','?'])]+=1
     entries.append(e)
 have={e['id'] for e in entries}
-pack=dict(id='swa',name='Kiswahili',glossLangs=['en'],theme={'ink':'#0d3b4f','sound':'#ffb81c'},
+pack=dict(id='swa',name='Kiswahili',glossLangs=['sw','en'],theme={'ink':'#0d3b4f','sound':'#ffb81c'},
   topics=[dict(id=a,title={'sw':b,'en':c}) for a,b,c,_ in TOPICS],entries=entries,audioBytes=ab,stories=stories,
   sounds=[[k,v] for k,v in SOUNDS.items() if v in have],
   lessons=[dict(id=a,title={'sw':b,'en':c},story=s,words=[w for w in ws.split() if w in have]) for a,b,c,s,ws in LESSONS],
